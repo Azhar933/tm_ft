@@ -16,6 +16,7 @@ const PlaceOrder = lazy(() => import("./pages/PlaceOrder"));
 const Orders = lazy(() => import("./pages/Orders"));
 const Verify = lazy(() => import("./pages/Verify"));
 const MiniStore = lazy(() => import("./pages/MiniStore"));
+const SelectDesign = lazy(() => import("./pages/SelectDesign"));
 
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -33,6 +34,7 @@ const App = () => {
             <Route path="about" element={<About />} />
             <Route path="contact" element={<Contact />} />
             <Route path="product/:productId" element={<Product />} />
+             <Route path="/select-design/:productId" element={<SelectDesign />} />
             <Route path="cart" element={<Cart />} />
             <Route path="login" element={<Login />} />
             <Route path="checkout" element={<Checkout />} />
